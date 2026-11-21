@@ -27,7 +27,7 @@ spec:
         fsGroupChangePolicy: OnRootMismatch
       containers:
         - name: valkey
-          image: docker.io/valkey/valkey:9.1-alpine
+          image: docker.io/valkey/valkey:9.1.4-alpine
           imagePullPolicy: IfNotPresent
           args:
             - valkey-server

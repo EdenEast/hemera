@@ -25,7 +25,7 @@ spec:
         fsGroupChangePolicy: OnRootMismatch
       containers:
         - name: send
-          image: registry.gitlab.com/timvisee/send:v3.5.0
+          image: registry.gitlab.com/timvisee/send:v3.5.1
           imagePullPolicy: IfNotPresent
           env:
             - name: DETECT_BASE_URL
